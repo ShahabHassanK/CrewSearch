@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+crewai
+crewai-tools
+langchain-google-genai
+langchain-groq
+litellm
+ddgs
+openpyxl
+pandas
+beautifulsoup4
+httpx
+sse-starlette
